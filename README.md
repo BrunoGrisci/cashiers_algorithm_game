@@ -1,15 +1,18 @@
 # Cashier's Algorithm Game
 
-<div align="right">
-English | <a href="./README.pt-BR.md">Português (Brasil)</a>
-</div>
+<p align="right">
+  <strong>English</strong> |
+  <a href="README.pt-BR.md">Português (Brasil)</a>
+</p>
 
 Cashier's Algorithm Game is an educational web game for practicing and teaching the change-making problem through interactive scenarios. Players serve customers by composing exact values with coins or stamps, while comparing algorithmic strategies (Greedy and Dynamic Programming) in a step-by-step visual way.
 
 🔗 Live demo: https://brunogrisci.github.io/cashiers  
 🔗 GitHub repository: https://github.com/BrunoGrisci/cashiers_algorithm_game
 
-[screenshot]
+![Overview of the Cashier's Algorithm Game](overview.png)
+
+---
 
 ## Features
 
